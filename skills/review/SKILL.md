@@ -2,7 +2,6 @@
 name: review
 description: List every line in the given files or text that breaks the "How to write" rules, with the rule it breaks and the fix. Changes nothing. Use when asked to review or check writing.
 argument-hint: "<files, folders, globs or pasted text>"
-disable-model-invocation: true
 ---
 
 Load the `plain-writing` skill. Review `$ARGUMENTS` against its rules and examples. With no argument, review the files changed on the current branch.

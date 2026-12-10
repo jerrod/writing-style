@@ -16,11 +16,11 @@ This plugin makes Claude write the way a person talks.
 - `/writing-style:review <files>` lists every line that breaks a rule and gives the fix. It changes nothing.
 - `/writing-style:rewrite <files>` fixes every line of every file and reports what changed.
 
-Claude runs review and rewrite only when you type the command.
+You don't need the command. Claude can run review or rewrite itself when you ask it, in plain words, to check or fix writing.
 
 ## Checks
 
-CI runs `bin/check` on every push and pull request. `bin/check` fails when:
+CI runs `bin/check` on every pull request and every push to `main`. `bin/check` fails when:
 
 - A manifest doesn't parse, or a skill has no name or description.
 - The hook prints anything but the rules.
