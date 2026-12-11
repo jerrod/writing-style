@@ -68,8 +68,8 @@ When someone asks you to fix the writing, read every line of every file, includi
 | The script is at the end of this page. | Describes the document | Delete it. |
 | The call routing change around October 10 | Heading claims a cause nobody checked | Talk time stops after October 9 |
 | 495 and 450 | Numbers with no noun | 495 deflected sessions, 450 of them judged |
-| We gave Claude Code the 26Q3 workbook and nothing else. It didn't see any of the other files. | Drama: says it twice for effect | We gave Claude Code the 26Q3 workbook. |
-| What Claude Code learned from one GMCR workbook | Drama: leans on a count | What Claude Code learned from the GMCR workbook |
+| We gave Claude Code the sales spreadsheet and nothing else. It didn't see any of the other files. | Drama: says it twice for effect | We gave Claude Code the sales spreadsheet. |
+| What Claude Code learned from one sales spreadsheet | Drama: leans on a count | What Claude Code learned from the sales spreadsheet |
 | This isn't a dashboard. It's a decision tool. | Drama: a contrast nobody raised | The dashboard shows which accounts to call first. |
 | And that's the whole point. | Drama: a closing line | Delete it. |
 | The file has one row per call, so count calls by `call_row_id`. | Tacked-on "so" | The file has one row per call. Count calls by `call_row_id`. |
