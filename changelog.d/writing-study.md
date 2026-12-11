@@ -1,0 +1,1 @@
+`bin/study` runs a held-out writing study on 16 real paragraphs. It compares the plugin with no plugin and with a one-line writing hook, on reading grade and on kept meaning, with paired exact tests. `study/PROTOCOL.md` describes the design.
