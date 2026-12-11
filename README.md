@@ -27,3 +27,16 @@ CI runs `bin/check` on every pull request and every push to `main`. `bin/check` 
 - A file other than the `plain-writing` skill copies a rule.
 - The plugin's own prose uses a word or phrase the rules ban.
 - A heading or a manifest description has a colon subtitle.
+
+## Evals
+
+`bin/eval` runs each case in `evals/` three times with the plugin and three times without it, and reports both scores. Each run spends tokens on your own Claude login, and `bin/eval` stops a run that passes $10. CI doesn't run it.
+
+| Case | What passes |
+|---|---|
+| `review-finds-violations` | Claude flags the rule breaks in a paragraph and changes nothing. |
+| `rewrite-fixes-violations` | Claude rewrites the paragraph with no banned words, keeps its facts and drops its origin story. |
+| `prompt-rules-keep-reasons` | Claude writes a prompt that gives each rule its reason in a sentence of its own. |
+| `code-task-skips-skills` | Claude doesn't run review or rewrite for a coding task. |
+
+The first two cases also report whether Claude ran the review or rewrite skill without being told its name. To run one case, pass its name: `bin/eval --case rewrite-fixes-violations`.
