@@ -120,7 +120,7 @@ def check_own_prose(rules):
     for path in prose_files():
         name = path.relative_to(root)
         for number, line in prose_lines(path, rules):
-            for match in banned.finditer(line):
+            for match in banned.finditer(re.sub(r'"[^"]*"', '""', line)):
                 errors.append(f"{name}:{number}: the rules ban {match.group(0)!r}")
             if path.suffix == ".md" and re.match(r"#+ .*: ", line):
                 errors.append(f"{name}:{number}: colon subtitle in a heading")
