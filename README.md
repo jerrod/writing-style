@@ -40,3 +40,22 @@ CI runs `bin/check` on every pull request and every push to `main`. `bin/check` 
 | `code-task-skips-skills` | Claude doesn't run review or rewrite for a coding task. |
 
 The first two cases also report whether Claude ran the review or rewrite skill without being told its name. To run one case, pass its name: `bin/eval --case rewrite-fixes-violations`.
+
+### Results
+
+These counts cover the review, rewrite and prompt cases, three runs each on each side, from December 11, 2026.
+
+| Model | Runs passed with the plugin | Runs passed without it |
+|---|---|---|
+| Claude Fable 5.2 | 5 of 9 | 0 of 9 |
+| Claude Fable 5.1 | 6 of 9 | 0 of 9 |
+| Claude Fable 5 | 5 of 9 | 1 of 9 |
+| Claude Opus 5.5 | 8 of 9 | 1 of 9 |
+| Claude Opus 5 | 4 of 9 | 1 of 9 |
+| Claude Opus 4.8 | 3 of 9 | 0 of 9 |
+| Claude Opus 4.7 | 5 of 9 | 0 of 9 |
+| Claude Opus 4.6 | 2 of 9 | 0 of 9 |
+| Claude Sonnet 5.5 | 4 of 9 | 0 of 9 |
+| Claude Haiku 5.5 | 3 of 9 | 0 of 9 |
+
+Every model passed the coding task in 3 of 3 runs on both sides. Without the plugin, every rewrite on every model kept at least one banned word. The table leaves out Sonnet 5, Sonnet 4.6 and Haiku 4.5.
