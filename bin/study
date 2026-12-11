@@ -1,0 +1,21 @@
+#!/bin/sh
+# Run the writing study for one model on one split of paragraphs: with the plugin, with no plugin,
+# and with a one-line writing hook. Then print the scores.
+# Usage: bin/study <model> <dev|test>
+set -eu
+cd "$(dirname "$0")/.."
+model=$1
+split=$2
+out=study/results/$model-$split
+mkdir -p "$out"
+common="--tag $split --model $model --runs 1 -j 4 --trust-plugin --no-publish --judge-model haiku --threshold 0 --max-cost-usd ${STUDY_MAX_COST_USD:-5}"
+# shellcheck disable=SC2086
+claude plugin eval . --eval-dir study/cases --ablation with-without $common --output-dir "$out/plugin" --json "$out/plugin.json"
+# The harness refuses an eval dir that links outside the plugin, so the one-line arm runs from a copy.
+oneline=$(mktemp -d)
+trap 'rm -rf "$oneline"' EXIT
+cp -R study/one-line/. "$oneline"
+cp -R study/cases "$oneline/cases"
+# shellcheck disable=SC2086
+claude plugin eval "$oneline" --eval-dir cases --ablation none $common --output-dir "$out/one-line" --json "$out/one-line.json"
+python3 study/analyze.py "$split"

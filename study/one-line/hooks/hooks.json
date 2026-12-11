@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Write plainly. Use short sentences, active voice and everyday words.'"
+          }
+        ]
+      }
+    ]
+  }
+}
