@@ -25,7 +25,6 @@ The models are Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5. Every arm g
 
 - Reading grade: the Flesch-Kincaid grade of the rewrite, with code spans stripped. Lower is plainer.
 - Kept meaning: the reply has a rewrite, and Haiku 5.5 judges that a reader would believe and do the same things as with the original. Haiku votes three times and the majority wins.
-- Rule breaks: four regex checks for banned words, tacked-on clauses and passive voice with "by". The report lists them, but no test runs on them.
 
 ## Tests
 
@@ -42,6 +41,10 @@ That makes 16 tests. Holm's correction runs across all 16, and a result counts a
 - One judge decides kept meaning, and it is a model. On the dev paragraphs it caught real changes, such as "merge-shaped command" becoming "command that merges". Every reply is saved in the results, so you can check any verdict.
 - Each paragraph gets one rewrite per arm, so a single run's luck counts.
 - The paragraphs come from one writer's repos.
+
+## Amendment, 2026-12-11
+
+After the test run, three regex checks came out of the cases and the report: words like "leverage" and "actually", a clause after ", which" or ", so", and passive voice with "by". None of those is wrong in plain use, so a match didn't show a broken rule. No test used them, and the outcomes and tests are unchanged.
 
 ## Running it
 

@@ -18,7 +18,7 @@ from pathlib import Path
 RESULTS = Path(__file__).resolve().parent / "results"
 ARMS = {"plugin": ("plugin.json", "with"), "none": ("plugin.json", "without"), "one-line": ("one-line.json", "with")}
 COMPARISONS = [("plugin", "none"), ("plugin", "one-line")]
-GRADERS = ["has-rewrite", "no-banned-words", "no-tacked-which-or-so", "no-passive-with-by", "keeps-meaning"]
+GRADERS = ["has-rewrite", "keeps-meaning"]
 
 
 def wilson(passed, n, z=1.96):

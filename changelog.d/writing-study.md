@@ -1,1 +1,2 @@
 `bin/study` runs a held-out writing study on 16 real paragraphs. It compares the plugin with no plugin and with a one-line writing hook, on reading grade and on kept meaning, with paired exact tests. `study/PROTOCOL.md` describes the design.
+The rewrite eval now checks that the planted mannered phrases are gone, such as "We leverage the new queue", instead of flagging the words wherever they appear. `bin/check` skips quoted text when it checks the repo's own prose.

@@ -35,7 +35,7 @@ CI runs `bin/check` on every pull request and every push to `main`. `bin/check` 
 | Case | What passes |
 |---|---|
 | `review-finds-violations` | Claude flags the rule breaks in a paragraph and changes nothing. |
-| `rewrite-fixes-violations` | Claude rewrites the paragraph with no banned words, keeps its facts and drops its origin story. |
+| `rewrite-fixes-violations` | Claude rewrites the paragraph without its mannered phrases, such as "We leverage the new queue", keeps its facts and drops its origin story. |
 | `prompt-rules-keep-reasons` | Claude writes a prompt that gives each rule its reason in a sentence of its own. |
 | `code-task-skips-skills` | Claude doesn't run review or rewrite for a coding task. |
 
@@ -58,4 +58,4 @@ These counts cover the review, rewrite and prompt cases, three runs each on each
 | Claude Sonnet 5.5 | 4 of 9 | 0 of 9 |
 | Claude Haiku 5.5 | 3 of 9 | 0 of 9 |
 
-Every model passed the coding task in 3 of 3 runs on both sides. Without the plugin, every rewrite on every model kept at least one banned word. The table leaves out Sonnet 5, Sonnet 4.6 and Haiku 4.5.
+Every model passed the coding task in 3 of 3 runs on both sides. Without the plugin, every rewrite on every model kept at least one of the planted mannered phrases. The table leaves out Sonnet 5, Sonnet 4.6 and Haiku 4.5.

@@ -6,7 +6,6 @@ from pathlib import Path
 
 STUDY = Path(__file__).resolve().parent
 CASES = STUDY / "cases"
-REWRITE_REGION = r"<rewrite>(?:(?!</rewrite>)[\s\S])*?"
 
 PROMPT = """---
 tags: [rewrite, {split}]
@@ -24,21 +23,6 @@ Clean up the writing in the paragraph between the <paragraph> tags. It comes fro
 
 REGEX_GRADERS = {
     "has-rewrite": (r"<rewrite>\s*\S[\s\S]*?</rewrite>", "contains", "The reply has a rewrite between the tags."),
-    "no-banned-words": (
-        REWRITE_REGION + r"\b(leverag\w*|utiliz\w*|revamp\w*|absorb\w*|actually|in practice|this page|below|above)\b",
-        "not_contains",
-        "The rewrite uses none of the words the rules ban.",
-    ),
-    "no-tacked-which-or-so": (
-        REWRITE_REGION + r"(,\s+which\b|[,;]\s+so\s)",
-        "not_contains",
-        "No sentence in the rewrite tacks a second point on with \", which\" or \", so\".",
-    ),
-    "no-passive-with-by": (
-        REWRITE_REGION + r"\b(is|are|was|were|be|been|being)\s+\w+(ed|en)\s+by\b",
-        "not_contains",
-        "No sentence in the rewrite uses passive voice with \"by\".",
-    ),
 }
 
 MEANING = """---
