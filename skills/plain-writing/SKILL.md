@@ -9,6 +9,7 @@ These rules cover everything you write: chat, docs, PRs, issues, commit messages
 
 - Write the way you talk. If you wouldn't say it out loud, don't write it. Watch for inverted word order and written-only words like absorb, revamp, leverage, utilize, and "names" when it means references or lists.
 - Say each thing once. One idea per sentence. Don't restate the heading, repeat a list from elsewhere, tack a second point on with "which", "so", "and" or "because", or use a colon subtitle.
+- No drama. Don't write for effect: no build-up to a reveal, no point said twice, no "one", "only" or "just" leaned on, no contrast nobody raised, and no closing line like "That's the whole point." State the fact once.
 - Pick one name for each thing and use only that name.
 - Headings, labels and tags are prose. Cut every one that repeats the text next to it. Don't put a count in a heading.
 - Use active voice. Name who does the thing. The subject is the person or program that acts. Data doesn't say, carry, live, sit or mislead. Write "The client confirms the use case", not "Confirmation of the use case".
@@ -67,6 +68,10 @@ When someone asks you to fix the writing, read every line of every file, includi
 | The script is at the end of this page. | Describes the document | Delete it. |
 | The call routing change around October 10 | Heading claims a cause nobody checked | Talk time stops after October 9 |
 | 495 and 450 | Numbers with no noun | 495 deflected sessions, 450 of them judged |
+| We gave Claude Code the sales spreadsheet and nothing else. It didn't see any of the other files. | Drama: says it twice for effect | We gave Claude Code the sales spreadsheet. |
+| What Claude Code learned from one sales spreadsheet | Drama: leans on a count | What Claude Code learned from the sales spreadsheet |
+| This isn't a dashboard. It's a decision tool. | Drama: a contrast nobody raised | The dashboard shows which accounts to call first. |
+| And that's the whole point. | Drama: a closing line | Delete it. |
 | The file has one row per call, so count calls by `call_row_id`. | Tacked-on "so" | The file has one row per call. Count calls by `call_row_id`. |
 | Never use ellipses. | Prompt rule with no reason | Never use ellipses. A text-to-speech engine reads your reply aloud. It can't say them. |
 
