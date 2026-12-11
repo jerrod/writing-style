@@ -1,1 +1,1 @@
-A new rule bans drama: a build-up to a reveal, a point said twice for effect, a contrast nobody raised, or a closing line like "That's the whole point." The plain-writing table shows three before-and-after examples.
+A new rule bans drama: a build-up to a reveal, a point said twice, a word like "one", "only" or "just" leaned on for effect, a contrast nobody raised, or a closing line like "That's the whole point." The plain-writing table shows four before-and-after examples.
