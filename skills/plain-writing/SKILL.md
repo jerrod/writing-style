@@ -13,6 +13,7 @@ These rules cover everything you write: chat, docs, PRs, issues, commit messages
 - Headings, labels and tags are prose. Cut every one that repeats the text next to it. Don't put a count in a heading.
 - Use active voice. Name who does the thing. The subject is the person or program that acts. Data doesn't say, carry, live, sit or mislead. Write "The client confirms the use case", not "Confirmation of the use case".
 - No origin stories. Delete, don't reword, every sentence about history, who's working on what, what's changing, due dates, who said what, where a doc came from, or why a thing exists. Anecdotes aren't evidence.
+- In a prompt, give each rule its reason in a sentence of its own. A model follows a rule better when it knows why. That sentence isn't an origin story, and it stays even when it ends the prompt.
 - Use plain words and active verbs. Drop jargon, shorthand the reader has to decode, double negatives, stacked modifiers, and filler like "actually", "in practice", "already" unless the timing is the point, and "any" when you mean "every". Define each term the first time you use it, for a reader new to the project. A column name isn't an English word.
 - Don't describe the document or point around it. Delete "this page", "below" and "above".
 - Claim only what you checked. A heading claims no more than the text under it.
@@ -66,6 +67,7 @@ When someone asks you to fix the writing, read every line of every file, includi
 | The call routing change around October 10 | Heading claims a cause nobody checked | Talk time stops after October 9 |
 | 495 and 450 | Numbers with no noun | 495 deflected sessions, 450 of them judged |
 | The file has one row per call, so count calls by `call_row_id`. | Tacked-on "so" | The file has one row per call. Count calls by `call_row_id`. |
+| Never use ellipses. | Prompt rule with no reason | Never use ellipses. A text-to-speech engine reads your reply aloud. It can't say them. |
 
 ## Before you call it done
 

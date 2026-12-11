@@ -2,7 +2,6 @@
 name: rewrite
 description: Rewrite every line of the given files so they follow the "How to write" rules, and keep a ledger of what changed. Use when asked to fix, rewrite or clean up writing.
 argument-hint: "<files, folders, globs or pasted text>"
-disable-model-invocation: true
 ---
 
 Load the `plain-writing` skill. Rewrite `$ARGUMENTS` so it follows its rules and examples. With no argument, rewrite the files changed on the current branch.
